@@ -17,7 +17,7 @@ void setupSlave() {
     setupLED(2);
     servSetup();
 
-    if (BTSlave.begin("webvinicDevice"))
+    if (BTSlave.begin("AnacDevice"))
     {
         Serial.println("Bluetooth iniciado com sucesso");
         Serial.print("ESP MAC Address: ");
